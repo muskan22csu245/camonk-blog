@@ -1,0 +1,79 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "The Future of FinTech in 2024",
+      "excerpt": "Discover how artificial intelligence and blockchain are reshaping the financial technology landscape.",
+      "content": "The intersection of finance and technology has never been more vibrant. As we look towards 2024, the role of the Chartered Accountant is evolving rapidly. From machine learning algorithms that can predict market trends to blockchain technology ensuring secure transactions, the future is here.\n\nKey trends to watch:\n1. AI-powered financial forecasting and analysis\n2. Blockchain technology for transparent auditing\n3. Automated compliance and regulatory solutions\n4. Real-time financial reporting systems\n\nThese innovations are not just buzzwords—they're transforming how accountants work and the value they provide to organizations.",
+      "author": "Financial Times",
+      "category": "Finance",
+      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z",
+      "favorite": false,
+      "featured": true,
+      "readTime": 8,
+      "views": 2450
+    },
+    {
+      "id": 2,
+      "title": "Audit Automation Tools That Transform Your Practice",
+      "excerpt": "Explore the latest tools revolutionizing audit processes and improving efficiency.",
+      "content": "Auditing has always been one of the most time-consuming aspects of accounting. But with modern automation tools, you can significantly reduce manual work and increase accuracy. From RPA (Robotic Process Automation) to AI-powered data analytics, these tools are game-changers.\n\nBenefits include:\n- 40% reduction in audit time\n- Improved accuracy in financial statements\n- Better documentation and compliance\n- Enhanced client communication\n\nThe firms that embrace these technologies early will have a competitive advantage in the market.",
+      "author": "David Chen",
+      "category": "Technology",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80",
+      "createdAt": "2024-01-14T14:30:00Z",
+      "updatedAt": "2024-01-14T14:30:00Z",
+      "favorite": true,
+      "featured": false,
+      "readTime": 6,
+      "views": 1890
+    },
+    {
+      "id": 3,
+      "title": "Understanding Tax Reforms in 2024",
+      "excerpt": "A comprehensive guide to the latest tax law changes affecting businesses and individuals.",
+      "content": "Tax regulations are constantly evolving, and staying updated is crucial for any accounting professional. The 2024 reforms introduce significant changes to corporate tax rates, personal deductions, and international tax compliance.\n\nKey changes:\n- Corporate tax rate adjustments\n- New deduction categories for small businesses\n- Enhanced international tax reporting requirements\n- Updated transfer pricing guidelines\n\nMake sure your firm is prepared for these changes to ensure client compliance and avoid penalties.",
+      "author": "Sarah Johnson",
+      "category": "Tax",
+      "image": "https://images.unsplash.com/photo-1460925895917-adbab38c2737?w=800&q=80",
+      "createdAt": "2024-01-12T09:15:00Z",
+      "updatedAt": "2024-01-12T09:15:00Z",
+      "favorite": false,
+      "featured": false,
+      "readTime": 7,
+      "views": 1650
+    },
+    {
+      "id": 4,
+      "title": "Soft Skills for Accountants",
+      "excerpt": "Why communication and leadership skills matter more than ever in accounting.",
+      "content": "While technical accounting knowledge is essential, soft skills are equally important in today's business environment. Clients don't just want accurate financial reports—they want strategic advisors who can communicate complex information clearly.\n\nEssential soft skills:\n- Clear and concise communication\n- Problem-solving and critical thinking\n- Time management and organization\n- Client relationship management\n- Leadership and teamwork\n\nInvesting in developing these skills will set you apart and accelerate your career growth.",
+      "author": "Michael Rodriguez",
+      "category": "Career",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80",
+      "createdAt": "2024-01-10T11:45:00Z",
+      "updatedAt": "2024-01-10T11:45:00Z",
+      "favorite": false,
+      "featured": false,
+      "readTime": 5,
+      "views": 1420
+    },
+    {
+      "id": 5,
+      "title": "Cloud-Based Accounting Solutions",
+      "excerpt": "The advantages of migrating your firm to cloud-based accounting platforms.",
+      "content": "Cloud accounting is no longer a luxury—it's a necessity. Modern firms are moving away from traditional on-premise solutions to embrace cloud-based platforms that offer flexibility, scalability, and security.\n\nKey advantages:\n- Real-time access from anywhere\n- Automatic updates and security patches\n- Scalable infrastructure\n- Better disaster recovery\n- Reduced IT costs\n\nLeading platforms like QuickBooks Online, Xero, and NetSuite are setting the standard for cloud accounting. Choose based on your firm's specific needs.",
+      "author": "Emma Wilson",
+      "category": "Technology",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
+      "createdAt": "2024-01-08T13:20:00Z",
+      "updatedAt": "2024-01-08T13:20:00Z",
+      "favorite": true,
+      "featured": false,
+      "readTime": 6,
+      "views": 2100
+    }
+  ]
+}
